@@ -3,9 +3,9 @@
         "default" => [
             "driver" => "mysql",
             "host" => "127.0.0.1",
-            "database" => "db_name",
-            "username" => "user",
-            "password" => "1234",
+            "database" => env_var("DEFAULT_CONN_DATABASE"),
+            "username" => env_var("DEFAULT_CONN_USERNAME"),
+            "password" => env_var("DEFAULT_CONN_PASSWORD"),
             "charset" => "utf8",
             "collation" => "utf8_unicode_ci",
             "prefix" => "",
