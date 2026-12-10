@@ -7,7 +7,7 @@
     "license": "Apache-2.0",
     "require": {
         "php": ">=8.4.0",
-        "dariodelogu/monti-framework-core": "^2.0"
+        "dariodelogu/monti-framework-core": "^2.1"
     },
     "scripts": {
         "post-autoload-dump": [
