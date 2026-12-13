@@ -19,6 +19,7 @@
 		<?php $document->printMetaTags() ?>
 		<link rel="canonical" href="<?=$document->canonical?>">
 		<?php $document->printFaviconLinks() ?>
+		<?= view("HTMLelements/theme") ?>
 		<?php $this->section("head") ?>
 		<?php $document->printStyles() ?>
 	</head>
