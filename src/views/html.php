@@ -15,7 +15,7 @@
 		<title><?=implode(" - ", array_filter([$document->title . $document->title_append, \Project::get()->name]))?></title>
 		<meta name="charset" content="UTF-8">
 		<meta name="viewport" content="width=device-width, initial-scale=1.0">
-		<meta name="theme-color" content="<?=config("app.colors.theme", "")?>">
+		<meta name="theme-color" content="<?=config("app.theme_color", "")?>">
 		<?php $document->printMetaTags() ?>
 		<link rel="canonical" href="<?=$document->canonical?>">
 		<?php $document->printFaviconLinks() ?>
